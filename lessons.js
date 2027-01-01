@@ -1,0 +1,20 @@
+// Add or edit lessons here only. refs are "surah:ayah"; verse text always comes from the Qur'an file.
+const LESSONS=[
+{level:'Beginner',title:'Writing rule: the small alif',refs:['1:2','1:4','1:6'],
+text:'Some long “a” sounds are written as a small alif (ـٰ) above the line, not as a full alif: ٱلْعَـٰلَمِينَ, مَـٰلِكِ. Do not generalise: check each word, because many others take a full alif. Tip: picture the small alif as part of the word’s shape.'},
+{level:'Beginner',title:'Writing rule: Salah with waw or alif',refs:['2:3','23:2','9:103','11:87'],
+text:'Without an attached pronoun, singular “Salah” is written with waw: ٱلصَّلَوٰةَ. With a pronoun it is usually written with alif: صَلَاتِهِمْ. Exceptions that keep the waw: 9:103 and 11:87. The plural (صَلَوَٰتِهِمْ, 23:9) is a different case.'},
+{level:'Intermediate',title:'Place rule: intercession and ransom',refs:['2:48','2:123'],
+text:'Both verses begin alike. In 2:48 intercession (شَفَـٰعَةٌ) is “not accepted” and comes first, then compensation (عَدْلٌ) is “not taken”. In 2:123 compensation comes first and is “not accepted”, then intercession “will not benefit”.'},
+{level:'Intermediate',title:'Place rule: the gate and Hittah',refs:['2:58','7:161'],
+text:'2:58: enter the gate prostrating, then say Hittah. 7:161: say Hittah, then enter the gate. Link: Al-Baqarah puts the gate first, Al-A‘raf puts the saying first. Also compare the verb forms and endings around them.'},
+{level:'Advanced',title:'Similar verses: Nasara and Sabi’in',refs:['2:62','5:69','22:17'],
+text:'2:62: Nasara then ٱلصَّـٰبِـِٔينَ. 5:69: ٱلصَّـٰبِـُٔونَ (with waw) then Nasara. 22:17: ٱلصَّـٰبِـِٔينَ then Nasara. So each of the three differs in order, ending, or both.'},
+{level:'Advanced',title:'Tashkeel rule: who fears whom',refs:['35:28'],
+text:'ٱللَّهَ has fathah: Allah is the object, the One feared. ٱلْعُلَمَـٰٓؤُا۟ has dammah: the scholars are the ones who fear. Changing these two harakat reverses the meaning. Note also the waw and silent alif in ٱلْعُلَمَـٰٓؤُا۟.'},
+{level:'Expert',title:'Count rule: the repeated verse of Ar-Rahman',refs:['55:13'],count:'55:13',
+text:'One verse returns again and again in Surah 55. Study the list of its places and the verse just before each one.'},
+{level:'Expert',title:'Count rule: Woe that Day to the deniers',refs:['77:15','83:10'],count:'77:15',
+text:'This verse repeats throughout Surah 77 and also appears in 83:10. Learn each number with the verse before it.'},
+{level:'Expert',title:'Verse numbers: anchors',refs:['2:255','24:35','36:1','55:13'],
+text:'Fix well-known verses as anchors, then count outward: learn the two verses before and after each anchor, then widen to blocks of ten.'}];
